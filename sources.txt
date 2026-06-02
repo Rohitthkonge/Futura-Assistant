@@ -1,0 +1,14 @@
+src/main/java/com/futuraassistant/ui/MainView.java
+src/main/java/com/futuraassistant/ui/SettingsDialog.java
+src/main/java/com/futuraassistant/ui/UiUtils.java
+src/main/java/com/futuraassistant/model/ChatSession.java
+src/main/java/com/futuraassistant/model/ChatMessage.java
+src/main/java/com/futuraassistant/model/Personality.java
+src/main/java/com/futuraassistant/model/ChatModel.java
+src/main/java/com/futuraassistant/service/OllamaService.java
+src/main/java/com/futuraassistant/service/OpenAIService.java
+src/main/java/com/futuraassistant/service/VoiceService.java
+src/main/java/com/futuraassistant/service/SessionStorage.java
+src/main/java/com/futuraassistant/MainApp.java
+src/main/java/com/futuraassistant/controller/ChatController.java
+src/ChatGPTDesktop.java

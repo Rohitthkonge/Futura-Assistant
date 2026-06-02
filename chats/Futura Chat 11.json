@@ -1,0 +1,8 @@
+{
+  "title": "Futura Chat 11",
+  "persona": "HELPFUL_ASSISTANT",
+  "messages": [
+    {"role": "User", "content": "LLO"},
+    {"role": "Assistant", "content": "Error: Ollama API error 500: {\"error\":\"model requires more system memory (3.5 GiB) than is available (3.3 GiB)\"}"}
+  ]
+}

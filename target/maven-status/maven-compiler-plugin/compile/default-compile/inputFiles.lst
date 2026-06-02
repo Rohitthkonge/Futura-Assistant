@@ -1,0 +1,13 @@
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/service/OpenAIService.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/service/VoiceService.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/service/OllamaService.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/MainApp.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/model/ChatMessage.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/model/Personality.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/ui/MainView.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/service/SessionStorage.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/model/ChatSession.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/ui/UiUtils.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/ui/SettingsDialog.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/controller/ChatController.java
+/home/rohitth-konge/Desktop/project-2/src/main/java/com/futuraassistant/model/ChatModel.java
